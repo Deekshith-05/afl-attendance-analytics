@@ -1,8 +1,16 @@
-pandas
-numpy
-requests
-beautifulsoup4
-lxml
-duckdb
-matplotlib
-jupyter
+# Data collection and analysis
+pandas>=2.2,<3
+numpy>=1.26,<3
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+lxml>=5,<7
+duckdb>=1.0,<3
+matplotlib>=3.9,<4
+
+# Model training and saved pipeline
+scikit-learn>=1.6,<2
+joblib>=1.4,<2
+
+# Notebooks
+jupyterlab>=4,<5
+ipykernel>=6,<8

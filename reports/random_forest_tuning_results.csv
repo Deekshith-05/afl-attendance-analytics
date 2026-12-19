@@ -1,0 +1,3 @@
+model,CV_MAE
+Untuned Random Forest,6482.720684723168
+Tuned Random Forest,6183.635542464501

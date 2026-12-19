@@ -2,6 +2,15 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .env
+.env.*
+!.env.example
 venv/
 .venv/
 *.pyc
+
+# Generated fitted models can exceed GitHub's file-size limit.
+models/*.joblib
+models/*.pkl
+
+# Common large local exports and notebooks' temporary files.
+*.tmp
